@@ -1,1 +1,53 @@
 @charset "UTF-8";
+
+table{
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table td{
+  padding: 20px;
+  text-align: center;
+}
+
+table tr{
+  display: flex; /* Flexboxを適用 */
+  width: 100%;
+}
+
+table tr:first-child{
+  margin-bottom: 50px;
+}
+
+tr:nth-child(1) td:nth-child(1){
+  width: 300px;
+  background-color: #ff7b7b;
+}
+tr:nth-child(1) td:nth-child(2){
+  background-color: #7b86ff;
+  flex: 1;
+}
+
+tr:nth-child(1) td:nth-child(3){
+  width: 300px;
+  background-color: #fff27b;
+}
+
+tr:nth-child(2) td:nth-child(1){
+  background-color: #7bff91;
+  flex: 1;
+}
+
+tr:nth-child(2) td:nth-child(2){
+  background-color: #ff7be2;
+  width: 400px;
+}
+tr:nth-child(2) td:nth-child(3){
+  background-color: #ffc67b;
+  width: 400px;
+}
+
+tr:nth-child(2) td:nth-child(4){
+  background-color: #7bf2ff;
+  flex: 1;
+}

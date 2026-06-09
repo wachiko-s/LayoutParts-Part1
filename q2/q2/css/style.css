@@ -1,2 +1,21 @@
 @charset "UTF-8";
 /* 回答はここから */
+
+.card--ul{
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+
+.card--box{
+  width: 200px;
+  background-color: #d2b48c;
+  outline: 10px solid #655;
+  box-shadow: 0 0 0 6px #655;
+  border-radius: 13px;
+  padding: 10px;
+  margin-right: 60px;
+}
+.card-box:last-child {
+  margin-right: 0;
+}

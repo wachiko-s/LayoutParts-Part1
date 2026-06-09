@@ -1,1 +1,41 @@
 @charset "UTF-8";
+
+.cell--table{
+  table-layout: fixed;
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #000;
+}
+
+table th,table td{
+  border: solid 1px black;
+  font-size: 18px;
+  padding: 10px;
+}
+
+table th{
+  background-color: #319c4a;
+  line-height: 26px;
+}
+
+table td{
+  text-align: center;
+}
+
+td:nth-child(1) {
+  background-color: #319c4a;
+  line-height: 26px;
+}
+
+tr:nth-child(2n){
+  background-color: #d5ffc7;
+  line-height: 22px;
+}
+tr:nth-child(odd){
+  background-color: #bcbcbc;
+  line-height: 22px;
+}
+
+tr:last-child{
+  border-top: 1px double rgb(255,255,255);
+}
