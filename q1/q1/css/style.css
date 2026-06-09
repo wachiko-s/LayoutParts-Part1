@@ -1,2 +1,87 @@
 @charset "UTF-8";
 /* 回答はここから */
+
+
+.white--align{
+  display: block;
+  width: 200px;
+  padding: 20px 0;
+  margin: 0 auto;
+  background-color: #fff;
+  text-align: center;
+}
+
+.align--box{
+  display: inline-block;
+  font-size: 16px;
+  width: 90px;
+  padding: 10px;
+  background-color: #a4b3e9;
+  text-align: center;
+}
+
+.white--margin{
+  display: block;
+  width: 200px;
+  padding: 20px 0;
+  margin: 0 auto;
+  background-color: #fff;
+}
+
+.margin--box{
+  display: block;
+  font-size: 16px;
+  width: 90px;
+  padding: 10px;
+  background-color: #a4b3e9;
+  margin: 0 auto;
+  text-align: center;
+}
+.table--box{
+  display: table-cell;
+  text-align: center;
+  vertical-align: middle;
+}
+.table--pare{
+  display: table;
+  width: 100%;
+  height: 100%;
+}
+
+.table--text{
+  display: inline-block;
+  background-color: #fff;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.flex--pare{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+.flex--box{
+  font-size: 16px;
+  text-align: center;
+  background-color: #fff;
+  padding: 10px;
+}
+
+.white--position{
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.position--box{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  background-color: #a4b3e9;
+  width: 90px;
+  padding: 10px;
+}
