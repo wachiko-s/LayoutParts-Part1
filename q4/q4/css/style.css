@@ -6,12 +6,13 @@ table{
 }
 
 table td{
+  display: table-cell;
   padding: 20px;
   text-align: center;
 }
 
 table tr{
-  display: flex; /* Flexboxを適用 */
+  display: table;
   width: 100%;
 }
 

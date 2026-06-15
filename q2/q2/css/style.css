@@ -16,6 +16,6 @@
   padding: 10px;
   margin-right: 60px;
 }
-.card-box:last-child {
+.card--box:last-child {
   margin-right: 0;
 }
