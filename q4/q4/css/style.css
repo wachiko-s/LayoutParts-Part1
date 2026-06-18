@@ -26,7 +26,6 @@ tr:nth-child(1) td:nth-child(1){
 }
 tr:nth-child(1) td:nth-child(2){
   background-color: #7b86ff;
-  flex: 1;
 }
 
 tr:nth-child(1) td:nth-child(3){
@@ -36,7 +35,6 @@ tr:nth-child(1) td:nth-child(3){
 
 tr:nth-child(2) td:nth-child(1){
   background-color: #7bff91;
-  flex: 1;
 }
 
 tr:nth-child(2) td:nth-child(2){
@@ -50,5 +48,4 @@ tr:nth-child(2) td:nth-child(3){
 
 tr:nth-child(2) td:nth-child(4){
   background-color: #7bf2ff;
-  flex: 1;
 }
